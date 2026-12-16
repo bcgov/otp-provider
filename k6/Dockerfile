@@ -1,5 +1,5 @@
 # See https://grafana.com/docs/k6/latest/results-output/real-time/timescaledb/. Need a custom build to support timescalDB.
-FROM golang:1.25 AS builder
+FROM golang:1.27 AS builder
 
 # Install xk6
 RUN go install go.k6.io/xk6/cmd/xk6@v1.4.12
